@@ -38,9 +38,8 @@ ATR/
 │   │   └── quiz_import/         # XML/JSON quiz question parsers (Admin Only)
 │   ├── Dockerfile               # Multi-stage python container build definition
 │   ├── requirements.txt         # Standalone backend requirements
-│   ├── main.py                  # CLI entrypoint for uvicorn runtime execution
-│   └── .env.example             # Template for API settings
-│
+│   └── main.py                  # CLI entrypoint for uvicorn runtime execution
+│   
 └── frontend/                    # Vite + React 19 Frontend Client
     ├── src/
     │   ├── assets/              # Static media and brand assets
@@ -58,8 +57,7 @@ ATR/
     │   └── main.tsx             # DOM mounting configuration
     ├── Dockerfile               # Multi-stage Node/Nginx build configuration
     ├── nginx.conf               # Nginx router fallbacks setup
-    ├── tsconfig.json            # Path alias configs (@/* pointing to src/*)
-    └── .env.example             # Template for client api server variables
+    └── tsconfig.json            # Path alias configs (@/* pointing to src/*)
 ```
 
 ---
